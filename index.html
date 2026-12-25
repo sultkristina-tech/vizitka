@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кристина Султанова — эксперт по земельным участкам</title>
+    <style>
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+
+        html {
+            -webkit-text-size-adjust: 100%;
+        }
+
+        body {
+            margin: 0;
+            background-color: #F8F3EA;
+            color: #2E2A26;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        .wrapper {
+            width: 100%;
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 48px 20px 64px;
+        }
+
+        header {
+            margin-bottom: 48px;
+        }
+
+        h1 {
+            margin: 0 0 12px;
+            font-size: clamp(2rem, 7vw, 3rem);
+            line-height: 1.15;
+            font-weight: 700;
+            letter-spacing: -0.01em;
+        }
+
+        .subtitle {
+            margin: 0;
+            font-size: clamp(1rem, 3.5vw, 1.25rem);
+            color: #6B6158;
+        }
+
+        section {
+            margin-bottom: 48px;
+        }
+
+        h2 {
+            margin: 0 0 16px;
+            font-size: clamp(1.35rem, 4.5vw, 1.75rem);
+            line-height: 1.25;
+            font-weight: 700;
+        }
+
+        p {
+            margin: 0 0 16px;
+        }
+
+        ul {
+            margin: 0;
+            padding-left: 22px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        li:last-child {
+            margin-bottom: 0;
+        }
+
+        .cta-section {
+            margin-bottom: 56px;
+        }
+
+        .cta-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            align-items: center;
+        }
+
+        .cta {
+            display: inline-block;
+            max-width: 100%;
+            padding: 18px 32px;
+            background-color: #8A402C;
+            color: #FFFFFF;
+            font-family: inherit;
+            font-size: clamp(1rem, 3.6vw, 1.15rem);
+            font-weight: 600;
+            line-height: 1.3;
+            text-align: center;
+            text-decoration: none;
+            border: 2px solid #8A402C;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: background-color 0.25s ease, border-color 0.25s ease,
+                        transform 0.2s ease, box-shadow 0.25s ease;
+            overflow-wrap: break-word;
+        }
+
+        .cta:hover {
+            background-color: #6E3222;
+            border-color: #6E3222;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(110, 50, 34, 0.25);
+        }
+
+        .cta:active {
+            transform: translateY(0);
+            box-shadow: 0 2px 6px rgba(110, 50, 34, 0.3);
+        }
+
+        .cta:focus-visible {
+            outline: 3px solid #2E2A26;
+            outline-offset: 3px;
+        }
+
+        .cta--secondary {
+            background-color: transparent;
+            color: #8A402C;
+        }
+
+        .cta--secondary:hover {
+            background-color: #8A402C;
+            color: #FFFFFF;
+            border-color: #8A402C;
+        }
+
+        .details {
+            margin-top: 16px;
+            padding: 16px 20px;
+            background-color: #EFE6D6;
+            border-radius: 10px;
+        }
+
+        .details[hidden] {
+            display: none;
+        }
+
+        .details p {
+            margin: 0;
+        }
+
+        footer {
+            padding-top: 24px;
+            border-top: 1px solid #E3DACB;
+            font-size: 0.95rem;
+            color: #6B6158;
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+        /* Появление первого блока за 400 мс */
+        .appear {
+            opacity: 0;
+            transform: translateY(12px);
+            animation: appear 400ms ease-out forwards;
+        }
+
+        @keyframes appear {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 400px) {
+            .wrapper {
+                padding: 32px 16px 48px;
+            }
+
+            .cta {
+                display: block;
+                width: 100%;
+                padding: 16px 20px;
+            }
+
+            .cta-row {
+                flex-direction: column;
+                align-items: stretch;
+            }
+        }
+
+        /* Уважение prefers-reduced-motion */
+        @media (prefers-reduced-motion: reduce) {
+            .appear {
+                animation: none;
+                opacity: 1;
+                transform: none;
+            }
+
+            .cta {
+                transition: none;
+            }
+
+            .cta:hover,
+            .cta:active {
+                transform: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="wrapper">
+
+        <header class="appear">
+            <h1>Кристина Султанова</h1>
+            <p class="subtitle">Эксперт по земельным участкам</p>
+        </header>
+
+        <main>
+            <section>
+                <h2>Безопасная сделка с землёй</h2>
+                <p>Помогаю провести безопасную сделку по продаже и покупке земельных участков, проверяю все скрытые риски и помогаю раскрыть потенциал земли.</p>
+            </section>
+
+            <section>
+                <h2>Зачем вам нужен эксперт по земле</h2>
+                <ul>
+                    <li>Проверка всех скрытых рисков перед сделкой</li>
+                    <li>Помощь в раскрытии потенциала земли</li>
+                    <li>Безопасное проведение сделки по продаже и покупке земельных участков</li>
+                </ul>
+            </section>
+
+            <section class="cta-section">
+                <h2>Связаться с экспертом</h2>
+                <div class="cta-row">
+                    <a class="cta" href="mailto:sultkristina@gmail.cjm">Проверить участок прямо сейчас</a>
+                    <button type="button"
+                            class="cta cta--secondary"
+                            id="detailsToggle"
+                            aria-expanded="false"
+                            aria-controls="detailsPanel">Показать детали</button>
+                </div>
+                <div class="details" id="detailsPanel" hidden>
+                    <p>Чтобы уточнить условия, напишите эксперту</p>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Кристина Султанова — эксперт по земельным участкам</p>
+        </footer>
+
+    </div>
+
+    <script>
+        (function () {
+            var toggle = document.getElementById('detailsToggle');
+            var panel = document.getElementById('detailsPanel');
+
+            if (!toggle || !panel) return;
+
+            function setExpanded(expanded) {
+                toggle.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+                toggle.textContent = expanded ? 'Скрыть детали' : 'Показать детали';
+                panel.hidden = !expanded;
+            }
+
+            toggle.addEventListener('click', function () {
+                var isExpanded = toggle.getAttribute('aria-expanded') === 'true';
+                setExpanded(!isExpanded);
+            });
+
+            // Кнопка является <button>, поэтому активируется клавишами Enter и Space
+            // из коробки. Явная обработка не требуется, но оставим защиту от
+            // возможных конфликтов на некоторых платформах.
+            toggle.addEventListener('keydown', function (event) {
+                if (event.key === ' ' || event.key === 'Spacebar') {
+                    event.preventDefault();
+                    toggle.click();
+                }
+            });
+        })();
+    </script>
+
+</body>
+</html>
